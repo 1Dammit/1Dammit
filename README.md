@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./meurdon.png" width="100%">
+<img src="WhatsApp Image 2026-12-18 at 12.15.54 (1).jpeg" width="100%">
 
 
 "Your ideals are not mine,
