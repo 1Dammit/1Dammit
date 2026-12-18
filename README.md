@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**1Dammit/1Dammit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="./meurdon.png" width="100%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+"Your ideals are not mine,
+but I shall not stop you from chasing them."
+
+
+✦ ───────────── ✦
+
+</div>
